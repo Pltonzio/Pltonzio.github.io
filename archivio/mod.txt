@@ -1,0 +1,10 @@
+modifiche al sito
+- la tendina della lingua non è corretta poichè è sotto a degli elementi  non viene visualizzata correttamente
+- a mappa passa sopra all'header quando i scorre mentre dovrebbe passare sotto
+- puoi sistemarmi la SEO della sezione galleria
+- puoi farmelo che funzioni bene anche per mobile
+- puoi mettere un font etrusco o romano per il titolo "il bucchero"
+- vorrei 1 immagine dentro la card sotto: Ambiente Unico, Cucina Tradizionale,  Opzioni per Tutti
+
+
+restituisci il file index.html completo

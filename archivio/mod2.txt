@@ -1,0 +1,8 @@
+modifiche al sito
+
+- menu a tendina delle lingue non funziona
+- collega la galleria sull'header per poterci navigare
+- per la mappa usa openstreetmap / leaflet
+
+
+restituisci il file html completo
